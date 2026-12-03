@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <div class="icone">✓</div>
+            <div>
+                <h1>TaskFlow</h1>
+                <p>Organize suas tarefas e simplifique seu dia.</p>
+            </div>
+        </header>
+
+        <section class="painel">
+            <div class="titulo-painel">
+                <h2>Minhas tarefas</h2>
+                <span class="status">Minha rotina</span>
+            </div>
+
+            <div class="adicionar">
+                <input
+                    type="text"
+                    id="titulo"
+                    placeholder="O que você precisa fazer?"
+                >
+                <button onclick="adicionarTarefa()">+ Adicionar</button>
+            </div>
+
+            <ul id="lista"></ul>
+        </section>
+
+        <footer>
+            <p>TaskFlow © 2026 · Desenvolvido com Node.js</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
